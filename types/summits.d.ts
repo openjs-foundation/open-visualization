@@ -4,6 +4,7 @@ declare module '@/content/summits.json' {
     status?: string;
     sponsor?: string;
     playlistUrl?: string;
+    recordingsUrl?: string;
     recapUrl?: string;
     date: string;
     location: string;

@@ -41,3 +41,13 @@ Seattle's State of the Union deck was also found through Drive search. The gener
 Seattle presentation was inspected and identified as Martin Schuhfuss's
 @vis.gl/react-google-maps talk. Ambiguous files and demonstration clips were not
 assigned to agenda entries.
+
+Zürich recordings were added from the edited video collection supplied on
+December 7, 2026:
+https://drive.google.com/drive/folders/14XfAwJtfwo0KGFz9xIenZ005FVt3rMVV
+
+The folder's “OpenVis Summit 2026 Videos” spreadsheet maps numbered MP4 files to
+session titles and speakers. All 19 edited recordings are linked individually
+from their matching agenda entries. The “Visualizing the Firehose” row is marked
+“Not published” and has no corresponding video link. Links use Drive viewers;
+no YouTube playlist was provided, and sharing settings were not changed.
