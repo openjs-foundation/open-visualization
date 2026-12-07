@@ -28,6 +28,7 @@ export default function SummitsPage() {
       <div className="space-y-12">
         {summitContent.summits.map((summit, index) => {
           const image = summit.image;
+          const recordingsUrl = summit.playlistUrl || summit.recordingsUrl;
           return (
             <article
               key={summit.url}
@@ -87,11 +88,11 @@ export default function SummitsPage() {
                   </span>
                 </div>
               </Link>
-              {(summit.playlistUrl || summit.recapUrl) && (
+              {(recordingsUrl || summit.recapUrl) && (
                 <div className="flex flex-wrap gap-6 px-6 pb-6 sm:px-8 sm:pb-8">
-                  {summit.playlistUrl && (
+                  {recordingsUrl && (
                     <a
-                      href={summit.playlistUrl}
+                      href={recordingsUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
