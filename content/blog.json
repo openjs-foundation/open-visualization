@@ -131,13 +131,6 @@
     "image": "/visgl/images/blog/blog-2021-10-deck-v8-6.webp"
   },
   {
-    "date": "Oct 14, 2020",
-    "title": "CARTO for deck.gl: The Best Way to Develop Spatial Apps",
-    "blurb": "CARTO adds support for building apps with deck.gl.",
-    "url": "https://www.carto.com/blog/carto-now-available-for-deck-gl/",
-    "image": "/visgl/images/blog/blog-2020-10-carto-for-deck.webp"
-  },
-  {
     "publication": "Medium",
     "date": "Aug 7, 2020",
     "title": "deck.gl 8.2 moves to Open Governance",
