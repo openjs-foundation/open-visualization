@@ -1,6 +1,69 @@
 [
   {
     "publication": "OpenJS Blog",
+    "date": "Jun 26, 2026",
+    "title": "SQLRooms Joins the OpenJS Foundation Under the Open Visualization Working Group",
+    "url": "https://openjsf.org/blog/sqlrooms-joins-openjs",
+    "image": "/visgl/images/news/2026-06-sqlrooms-joins-openjs.webp"
+  },
+  {
+    "publication": "OpenJS Blog",
+    "date": "Jun 25, 2026",
+    "title": "cosmos.gl v3 Is Here, Now Built on luma.gl",
+    "url": "https://openjsf.org/blog/cosmos-gl-v3",
+    "image": "/visgl/images/news/2026-06-cosmos-v3.webp"
+  },
+  {
+    "publication": "OpenJS Blog",
+    "date": "Dec 16, 2025",
+    "title": "Open Visualization Collaborator Summit 2025: Seattle Highlights",
+    "url": "https://openjsf.org/blog/open-vis-collab-summit-2025",
+    "image": "/visgl/images/news/2025-12-seattle-highlights.webp"
+  },
+  {
+    "publication": "OpenJS Blog",
+    "date": "Oct 30, 2025",
+    "title": "Perspective Joins the OpenJS Foundation as an Incubating Project",
+    "url": "https://openjsf.org/blog/perspective-joins-openjs",
+    "image": "/visgl/images/news/2025-10-perspective-joins-openjs.webp"
+  },
+  {
+    "publication": "OpenJS Blog",
+    "date": "Oct 16, 2025",
+    "title": "JavaScriptLandia Awards 2025: vis.gl’s Xiaoji Chen Named Unsung Hero",
+    "url": "https://openjsf.org/blog/javascriptlandia-awards-2025",
+    "image": "/visgl/images/news/2025-10-javascriptlandia.webp"
+  },
+  {
+    "publication": "OpenJS Blog",
+    "date": "Aug 19, 2025",
+    "title": "GeoDa AI Joins the Open Visualization Collaboration Space",
+    "url": "https://openjsf.org/blog/introducing-geoda-ai",
+    "image": "/visgl/images/news/2025-08-geoda-ai.webp"
+  },
+  {
+    "publication": "OpenJS Blog",
+    "date": "May 14, 2025",
+    "title": "Introducing cosmos.gl: High-Performance Graph Visualization Engine Joins the OpenJS Foundation",
+    "url": "https://openjsf.org/blog/introducing-cosmos-gl",
+    "image": "/visgl/images/news/2025-05-cosmos-joins-openjs.webp"
+  },
+  {
+    "publication": "Foursquare",
+    "date": "Jan 29, 2025",
+    "title": "Foursquare Brings Enterprise-Grade Spatial Analytics to Your Browser with Kepler.gl 3.1",
+    "url": "https://foursquare.com/resources/blog/products/foursquare-brings-enterprise-grade-spatial-analytics-to-your-browser-with-kepler-gl-3-1/",
+    "image": "/visgl/images/news/2025-01-kepler-3-1.webp"
+  },
+  {
+    "publication": "OpenJS Blog",
+    "date": "May 16, 2024",
+    "title": "Vis.gl Welcomes Version 1.0 of the React Google Maps Library",
+    "url": "https://openjsf.org/blog/visgl-1.0-react-google-maps",
+    "image": "/visgl/images/news/2024-05-react-google-maps.webp"
+  },
+  {
+    "publication": "OpenJS Blog",
     "date": "Mar 27, 2024",
     "title": "Open Source Data Visualization Project deck.gl v9 Released",
     "url": "https://openjsf.org/blog/deckgl-v9",
@@ -12,6 +75,13 @@
     "title": "Introducing kepler.gl 3.0",
     "url": "https://openjsf.org/blog/whats-new-in-the-keplergl-30-application",
     "image": "https://images.prismic.io/openjsf/658345b4531ac2845a26d4f3_BlogPostImagesOpenJS.png?auto=format,compress"
+  },
+  {
+    "publication": "Google Maps Platform",
+    "date": "Nov 2, 2023",
+    "title": "Introducing React Components for the Maps JavaScript API",
+    "url": "https://mapsplatform.google.com/resources/blog/introducing-react-components-for-the-maps-javascript-api/",
+    "image": "/visgl/images/news/2023-11-google-react-components.webp"
   },
   {
     "publication": "OpenJS Blog",
@@ -29,10 +99,38 @@
   },
   {
     "publication": "OpenJS Blog",
+    "date": "Jun 30, 2022",
+    "title": "OpenJS World 2022: Opening Remarks from Robin Ginn and Chris Gervang",
+    "url": "https://openjsf.org/blog/openjs-world-2022-opening-remarks-robin-ginn-chris-gervang",
+    "image": "/visgl/images/news/2022-06-openjs-world-keynote.webp"
+  },
+  {
+    "publication": "OpenJS Blog",
     "date": "Jun 7, 2022",
     "title": "OpenJS World 2022: OpenJS Foundation Welcomes Urban Computing Foundation, vis.gl and kepler.gl",
     "url": "https://openjsf.org/blog/2022/06/07/openjs-world-2022-openjs-foundation-welcomes-urban-computing-foundation-vis-gl-and-kepler-gl/",
     "image": "/visgl/images/news/opevis-openjs-keynote.jpeg"
+  },
+  {
+    "publication": "Google Maps Platform",
+    "date": "Oct 12, 2021",
+    "title": "Richer Data Visualization on Google Maps Platform Using deck.gl",
+    "url": "https://mapsplatform.google.com/resources/blog/richer-data-visualization-google-maps-platform-using-deckgl/",
+    "image": "/visgl/images/news/2021-10-google-deckgl.webp"
+  },
+  {
+    "publication": "Foursquare",
+    "date": "Jul 20, 2021",
+    "title": "Foursquare Joins Linux Foundation to Accelerate Open Geospatial Software Development",
+    "url": "https://foursquare.com/resources/blog/news/foursquare-joins-linux-foundation-to-accelerate-open-geospatial-software/",
+    "image": "/visgl/images/news/2021-07-foursquare-ucf.webp"
+  },
+  {
+    "publication": "Linux Foundation",
+    "date": "May 7, 2019",
+    "title": "Linux Foundation Launches the Urban Computing Foundation, with kepler.gl as Its First Project",
+    "url": "https://www.linuxfoundation.org/press/press-release/linux-foundation-supports-community-development-to-improve-mobility-transportation-safety-and-infrastructure-with-new-urban-computing-foundation",
+    "image": "/visgl/images/news/2019-05-urban-computing-foundation.webp"
   },
   {
     "publication": "Meetup",
@@ -46,6 +144,13 @@
     "date": "Oct 26, 2017",
     "title": "Hello data! How to design visualizations for humans",
     "url": "https://www.meetup.com/Uber-Engineering-Events-New-York/events/244112935/",
+    "image": "/visgl/images/news/meetup.png"
+  },
+  {
+    "publication": "Meetup",
+    "date": "Aug 31, 2017",
+    "title": "A Journey Through Space and Time",
+    "url": "https://www.meetup.com/Uber-Engineering-Events-Seattle/events/242258284/",
     "image": "/visgl/images/news/meetup.png"
   },
   {
@@ -66,14 +171,21 @@
     "publication": "Uber Engineering Blog",
     "date": "Aug 28, 2017",
     "title": "Engineering Uber’s Self-Driving Car Visualization Platform for the Web",
-    "url": "https://eng.uber.com/atg-dataviz/",
+    "url": "https://web.archive.org/web/20220523041804/https://eng.uber.com/atg-dataviz/",
     "image": "/visgl/images/news/atgdataviz.png"
   },
   {
+    "publication": "Techcrunch",
+    "date": "Jun 29, 2017",
+    "title": "Uber crosses the 5 billion trip milestone amid ongoing issues",
+    "url": "https://techcrunch.com/2017/06/29/uber-crosses-the-5-billion-trip-milestone-amid-ongoing-issues/",
+    "image": "/visgl/images/news/5billion.png"
+  },
+  {
     "publication": "Meetup",
-    "date": "Aug 31, 2017",
-    "title": "A Journey Through Space and Time",
-    "url": "https://www.meetup.com/Uber-Engineering-Events-Seattle/events/242258284/",
+    "date": "Jun 20, 2017",
+    "title": "Building Applications to Explore Geospatial Data",
+    "url": "https://www.meetup.com/UberEvents/events/240669911/",
     "image": "/visgl/images/news/meetup.png"
   },
   {
@@ -84,25 +196,11 @@
     "image": "/visgl/images/news/opensource.png"
   },
   {
-    "publication": "Techcrunch",
-    "date": "Jan 29, 2017",
-    "title": "Uber crosses the 5 billion trip milestone amid ongoing issues",
-    "url": "https://techcrunch.com/2017/06/29/uber-crosses-the-5-billion-trip-milestone-amid-ongoing-issues/",
-    "image": "/visgl/images/news/5billion.png"
-  },
-  {
     "publication": "YouTube",
     "date": "Jan 20, 2017",
     "title": "Visualizing Data with deck.gl - Nicolas Garcia Belmonte",
     "url": "https://www.youtube.com/watch?v=HU1K7Vhfe-A",
     "image": "/visgl/images/news/nicotalk.png"
-  },
-  {
-    "publication": "Meetup",
-    "date": "Jun 20, 2017",
-    "title": "Building Applications to Explore Geospatial Data",
-    "url": "https://www.meetup.com/UberEvents/events/240669911/",
-    "image": "/visgl/images/news/meetup.png"
   },
   {
     "publication": "Business Insider",
@@ -122,8 +220,8 @@
     "publication": "Uber Engineering Blog",
     "date": "Nov 10, 2016",
     "title": "Visualize Data Sets on the Web with Uber Engineering’s deck.gl Framework",
-    "url": "https://eng.uber.com/deck-gl-framework/",
-    "image": "/visgl/images/news/deckglframework.png"
+    "url": "https://web.archive.org/web/20191018045616/https://eng.uber.com/deck-gl-framework/",
+    "image": "/visgl/images/news/deckgl.png"
   },
   {
     "publication": "Scale Conference",
@@ -136,7 +234,7 @@
     "publication": "Uber Engineering Blog",
     "date": "May 3, 2016",
     "title": "Engineering Intelligence Through Data Visualization at Uber",
-    "url": "https://eng.uber.com/data-viz-intel/",
+    "url": "https://web.archive.org/web/20191221134347/https://eng.uber.com/data-viz-intel/",
     "image": "/visgl/images/news/datavizintel.png"
   }
 ]
