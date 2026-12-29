@@ -25,7 +25,7 @@ const social = [
   },
   {
     name: 'OpenJS Public Calendar for OpenVis meetings',
-    href: 'https://calendar.google.com/calendar/embed?src=linuxfoundation.org_fuop4ufv766f9avc517ujs4i0g%40group.calendar.google.com',
+    href: 'https://calendar.openjsf.org',
     icon: GoogleCalendarIcon,
   },
 ];

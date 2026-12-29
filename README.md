@@ -1,6 +1,6 @@
 # Open Visualization
 
-The Open Visualization Collaboration Space “OpenVis” is a forum within the OpenJS Foundation to neutrally govern the most comprehensive and widely adopted visualization libraries based on JavaScript and WebGL.
+The Open Visualization Working Group (OpenVis) is a forum within the OpenJS Foundation. It provides neutral governance for a group of open source visualization libraries for the web.
 
 This is our website, built on [Next.js](https://nextjs.org/) and hosted on [Vercel](https://vercel.com/).
 

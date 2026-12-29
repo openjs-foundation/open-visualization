@@ -5,6 +5,7 @@ import Callout from '@/components/callout';
 import Community from '@/components/community';
 import Hero from '@/components/hero';
 import Logos from '@/components/logos';
+import homeContent from '@/content/home.json';
 import summitContent from '@/content/summits.json';
 import ProjectsPreview from '@/components/projects-preview';
 
@@ -20,7 +21,7 @@ import type { ReactElement } from 'react';
 export const generateMetadata = async (): Promise<Metadata> => {
   const { data } = await createClient().getSingle('home');
 
-  return createMetadata(data.title ?? '', data.description ?? '');
+  return createMetadata(data.title ?? '', homeContent.metaDescription);
 };
 
 const Home = async (): Promise<ReactElement> => {
@@ -33,17 +34,8 @@ const Home = async (): Promise<ReactElement> => {
   return (
     <>
       <Hero
-        title={
-          //data.hero_title
-          // Temporary change until we can change it in Prismic
-          'Open Source tools for big data visualization on the web'
-        }
-        description={
-          //data.hero_description
-          // Temporary change until we can change it in Prismic
-          `The Open Visualization Collaboration Space “OpenVis” is a forum within the OpenJS Foundation to neutrally govern a growing suite of widely adopted visualization libraries targeting TypeScript, JavaScript, WebGPU, WebGL and WebAssembly.
-          `
-        }
+        title={homeContent.title}
+        description={homeContent.description}
         actions={data.hero_actions}
         focusAreas={
           []
@@ -77,9 +69,9 @@ const Home = async (): Promise<ReactElement> => {
       />
 
       <Community
-        title={data.community_title}
-        description={data.community_description}
-        items={data.community_outlinks}
+        title={homeContent.community.title}
+        description={homeContent.community.description}
+        items={homeContent.community.items}
       />
       {/* <MyApp><VisGLHero /></MyApp> */}
       {/* <MyApp>

@@ -35,7 +35,7 @@ const Community: FC<CommunityProps> = ({ title, description, items }) => (
           {description}
         </p>
       </div>
-      <dl className="mt-12 grid grid-cols-1 gap-16 sm:mt-24 lg:grid-cols-4">
+      <dl className="mt-12 grid grid-cols-1 gap-16 sm:mt-24 sm:grid-cols-2 lg:grid-cols-3">
         {items.map(
           (
             {

@@ -6,6 +6,7 @@ import { createClient, repositoryName } from '@/lib/prismic';
 import type { FC, ReactElement, ReactNode } from 'react';
 import '../styles/globals.css';
 import Footer from '@/components/footer';
+import homeContent from '@/content/home.json';
 import news from '@/content/news.json';
 import blogPosts from '@/content/blog.json';
 import type { Viewport } from 'next';
@@ -41,9 +42,9 @@ const Layout: FC<LayoutProps> = async ({ children }): Promise<ReactElement> => {
             {children}
             <Footer
               navigation={settings.navigation}
-              description={data.hero_description}
+              description={homeContent.description}
               projects={data.projects}
-              community={data.community_outlinks}
+              community={homeContent.community.items}
             />
           </PrismicPreview>
         </Providers>
