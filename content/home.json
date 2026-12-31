@@ -80,6 +80,15 @@
           "link_type": "Web",
           "url": "https://github.com/openjs-foundation/openvis-working-group/blob/main/best-practices.md"
         }
+      },
+      {
+        "community_outlink_title": "Suggest a social media post",
+        "community_outlink_description": "Made something with one of the projects? Tell us about it. We share films, releases, talks and work by people who use the projects.",
+        "community_outlink_cta_label": "How to suggest a post",
+        "community_outlink_cta_link": {
+          "link_type": "Web",
+          "url": "https://github.com/openjs-foundation/openvis-working-group/blob/main/socials.md"
+        }
       }
     ]
   }
