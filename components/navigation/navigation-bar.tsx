@@ -3,6 +3,7 @@
 import BlogMenuContent from '@/components/navigation/blog-menu-content';
 import NewsMenuContent from '@/components/navigation/news-menu-content';
 import ProjectsMenuContent from '@/components/navigation/projects-menu-content';
+import Logo from '@/components/logo';
 import SummitsMenuContent from '@/components/navigation/summits-menu-content';
 import {
   Drawer,
@@ -25,7 +26,6 @@ import { cn } from '@/lib/utils';
 import type { HomeDocumentData } from '@/prismicio-types';
 import { Menu, Moon, Sun, X } from 'lucide-react';
 import { useTheme } from 'next-themes';
-import Image from 'next/image';
 import Link from 'next/link';
 import type { FC } from 'react';
 import React from 'react';
@@ -72,14 +72,8 @@ const NavigationBar: FC<NavbarProps> = ({
         <div className="flex h-16 justify-between">
           <div className="flex">
             <div className="flex flex-shrink-0 items-center">
-              <Link href="/" aria-label="Home">
-                <Image
-                  src="/openjs-foundation.svg"
-                  width={101}
-                  height={32}
-                  alt=""
-                  className="dark:brightness-0 dark:invert"
-                />
+              <Link href="/" aria-label="Open Visualization home">
+                <Logo name="openvis" className="h-[33px] w-auto" />
               </Link>
             </div>
           </div>
@@ -216,7 +210,7 @@ const NavigationBar: FC<NavbarProps> = ({
                       About
                     </Link>
                     <Link
-                      href="/get-involved"
+                      href="/#get-involved"
                       className="block py-2 text-base font-medium text-gray-700 dark:text-gray-200"
                       onClick={() => setIsOpen(false)}
                     >

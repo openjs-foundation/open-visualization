@@ -62,7 +62,8 @@ const config: Config = {
       },
       fontFamily: {
         sans: [
-          'Graphik Web',
+          'var(--font-figtree-arrows)',
+          'var(--font-figtree)',
           '-apple-system',
           'BlinkMacSystemFont',
           'Segoe UI',

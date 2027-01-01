@@ -192,7 +192,7 @@
             },
             {
               "name": "probe.gl",
-              "url": "https://probe.gl",
+              "url": "https://visgl.github.io/probe.gl/",
               "image": "/visgl/images/frameworks/probe.png",
               "description": "Logging and code instrumentation utilities."
             },

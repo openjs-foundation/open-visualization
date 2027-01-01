@@ -1,0 +1,95 @@
+{
+  "metaDescription": "Open source tools for high performance data visualization and computation on the web. The Open Visualization Working Group (OpenVis) is a forum within the OpenJS Foundation that provides neutral governance for a group of visualization libraries.",
+  "title": "Open source tools for big data visualization on the web",
+  "description": "The Open Visualization Working Group (OpenVis) is a forum within the OpenJS Foundation. It provides neutral governance for a growing group of visualization libraries built with TypeScript, JavaScript, WebGPU, WebGL and WebAssembly.",
+  "about": {
+    "title": "Open Visualization Working Group",
+    "description": "The Open Visualization Working Group is a forum within the OpenJS Foundation. It provides neutral governance for a group of open source visualization libraries for the web.",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Open Visualization helps developers, data scientists, visualization specialists and engineers build high performance GPU visualizations. We use an open governance model that encourages participation and technical contribution, and gives projects long-term stewardship by a variety of stakeholders.",
+        "spans": []
+      },
+      {
+        "type": "paragraph",
+        "text": "Contributors are welcome at any time. They may also take part in the Cross Project Council, the technical governance body of the OpenJS Foundation, whether or not they are members.",
+        "spans": []
+      },
+      {
+        "type": "paragraph",
+        "text": "OpenJS working groups bring projects together in areas where they share problems and opportunities. They help community-led work reach more people and coordinate across the JavaScript ecosystem.",
+        "spans": []
+      }
+    ]
+  },
+  "community": {
+    "title": "Get involved",
+    "description": "Open Visualization is open to everyone. Here is how to take part.",
+    "items": [
+      {
+        "community_outlink_title": "Join the working group",
+        "community_outlink_description": "Anyone can take part. Learn how to join the discussion, attend meetings and take part in the Cross Project Council, the technical governance body of the OpenJS Foundation.",
+        "community_outlink_cta_label": "How to join",
+        "community_outlink_cta_link": {
+          "link_type": "Web",
+          "url": "https://github.com/openjs-foundation/openvis-working-group/blob/main/join.md"
+        }
+      },
+      {
+        "community_outlink_title": "Contribute code or a project",
+        "community_outlink_description": "Find the contributing guide for each project. You can also bring your own project, either as a new OpenJS Foundation project or as part of vis.gl.",
+        "community_outlink_cta_label": "Contribute",
+        "community_outlink_cta_link": {
+          "link_type": "Web",
+          "url": "https://github.com/openjs-foundation/openvis-working-group/blob/main/contribute.md"
+        }
+      },
+      {
+        "community_outlink_title": "Watch talks and meetings",
+        "community_outlink_description": "Find summit videos, meeting recordings, slides and notes on our media page.",
+        "community_outlink_cta_label": "View media",
+        "community_outlink_cta_link": {
+          "link_type": "Web",
+          "url": "https://github.com/openjs-foundation/openvis-working-group/blob/main/media.md"
+        }
+      },
+      {
+        "community_outlink_title": "Chat on Slack",
+        "community_outlink_description": "Join the OpenJS Foundation Slack workspace and find us in the #open-visualization channel.",
+        "community_outlink_cta_label": "Join on Slack",
+        "community_outlink_cta_link": {
+          "link_type": "Web",
+          "url": "https://slack-invite.openjsf.org/"
+        }
+      },
+      {
+        "community_outlink_title": "Come to a meeting",
+        "community_outlink_description": "We meet online every two weeks, on Thursday at 10:00 am Pacific time. Present your project, discuss ideas or listen in. Look for \"Open Visualization Biweekly Meeting\" on the calendar.",
+        "community_outlink_cta_label": "Open the calendar",
+        "community_outlink_cta_link": {
+          "link_type": "Web",
+          "url": "https://calendar.openjsf.org"
+        }
+      },
+      {
+        "community_outlink_title": "Learn and share best practices",
+        "community_outlink_description": "Read guides on performance, rendering, color and accessibility. You can share what you know at a meeting or a summit, or suggest a post for the OpenJS Foundation blog.",
+        "community_outlink_cta_label": "Read the guides",
+        "community_outlink_cta_link": {
+          "link_type": "Web",
+          "url": "https://github.com/openjs-foundation/openvis-working-group/blob/main/best-practices.md"
+        }
+      },
+      {
+        "community_outlink_title": "Suggest a social media post",
+        "community_outlink_description": "Made something with one of the projects? Tell us about it. We share films, releases, talks and work by people who use the projects.",
+        "community_outlink_cta_label": "How to suggest a post",
+        "community_outlink_cta_link": {
+          "link_type": "Web",
+          "url": "https://github.com/openjs-foundation/openvis-working-group/blob/main/socials.md"
+        }
+      }
+    ]
+  }
+}

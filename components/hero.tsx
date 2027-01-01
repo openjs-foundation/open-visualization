@@ -7,6 +7,7 @@ import tailwindConfig from '@/tailwind.config';
 import type { HomeDocumentData } from '@/prismicio-types';
 import type { FilledLinkToWebField } from '@prismicio/types';
 import type { FC } from 'react';
+import Logo from './logo';
 import ProjectsPreview from './projects-preview';
 
 const fullConfig = resolveConfig(tailwindConfig);
@@ -55,12 +56,10 @@ const Hero: FC<HeroProps> = ({ title, description, actions, focusAreas }) => (
         <div className="mx-auto max-w-4xl pt-20 sm:pt-32 sm:pb-16">
           <div>
             <div>
-              <Image
-                src="/logo.svg"
-                width={400}
-                height={64}
-                alt=""
-                className="mb-8 max-w-[15rem] dark:brightness-0 dark:invert sm:mx-auto sm:max-w-none"
+              <Logo
+                name="pair"
+                alt="OpenJS Foundation and the Open Visualization Working Group"
+                className="mb-10 h-auto w-full max-w-[34rem] sm:mx-auto"
               />
               <h1 className="text-4xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-center sm:text-6xl">
                 {title}

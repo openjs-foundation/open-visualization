@@ -19,7 +19,7 @@ const BlogPage = async () => {
     <div className="mx-auto max-w-7xl py-16 px-4 sm:px-6 lg:px-8">
       <div className="mb-12">
         <h2 className="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100 mb-3">
-          Open Visualization Collaboration Space Blog
+          Open Visualization Blog
         </h2>
         <p className="text-lg text-gray-600 dark:text-gray-400 mb-8">
           Deep dives into the Open Visualization frameworks and applications

@@ -3,10 +3,10 @@ import clsx from 'clsx';
 import {
   ArrowUpRight,
   Calendar,
-  Clock,
   Heart,
   Pencil,
   Plus,
+  Send,
   Slack,
 } from 'lucide-react';
 import type { HomeDocumentData } from '@/prismicio-types';
@@ -19,7 +19,7 @@ type CommunityProps = {
   readonly items: HomeDocumentData['community_outlinks'];
 };
 
-const icons = [Heart, Plus, Heart, Slack, Calendar, Pencil, Clock];
+const icons = [Heart, Plus, Heart, Slack, Calendar, Pencil, Send];
 
 const Community: FC<CommunityProps> = ({ title, description, items }) => (
   <div
@@ -35,7 +35,7 @@ const Community: FC<CommunityProps> = ({ title, description, items }) => (
           {description}
         </p>
       </div>
-      <dl className="mt-12 grid grid-cols-1 gap-16 sm:mt-24 lg:grid-cols-4">
+      <dl className="mt-12 grid grid-cols-1 gap-16 sm:mt-24 sm:grid-cols-2 lg:grid-cols-4">
         {items.map(
           (
             {

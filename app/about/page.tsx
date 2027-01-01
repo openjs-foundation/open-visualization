@@ -1,3 +1,4 @@
+import homeContent from '@/content/home.json';
 import { createClient } from '@/lib/prismic';
 import { HomeDocumentData } from '@/prismicio-types';
 import { PrismicRichText } from '@prismicio/react';
@@ -120,9 +121,9 @@ const AboutPage = async () => {
 
   return (
     <About
-      title={data.about_title}
-      description={data.about_description}
-      content={data.about_content}
+      title={homeContent.about.title}
+      description={homeContent.about.description}
+      content={homeContent.about.content}
       image={data.about_image}
     />
   );
