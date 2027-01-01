@@ -1,6 +1,7 @@
 import XIcon from './icons/x';
 import GoogleCalendarIcon from './icons/googleCalendar';
 import LinkedInIcon from './icons/linkedin';
+import YouTubeIcon from './icons/youtube';
 import Image from 'next/image';
 import Logo from './logo';
 import type { FC } from 'react';
@@ -24,6 +25,11 @@ const social = [
     name: 'Open Visualization on LinkedIn',
     href: 'https://www.linkedin.com/company/openvisualization',
     icon: LinkedInIcon,
+  },
+  {
+    name: 'Open Visualization on YouTube',
+    href: 'https://www.youtube.com/@OpenVis',
+    icon: YouTubeIcon,
   },
   {
     name: 'OpenJS Public Calendar for OpenVis meetings',
