@@ -19,7 +19,7 @@ const authors: Metadata['authors'] = [
   },
 ];
 const publisher = 'OpenJS Foundation';
-const xHandle = '@openjsf';
+const xHandle = '@openvisorg';
 
 export const createMetadata: MetadataGenerator = (
   title,
@@ -62,13 +62,15 @@ export const createMetadata: MetadataGenerator = (
       title: parsedTitle,
       description,
       type: 'website',
-      images,
+      // Without an image of its own, a page shows app/opengraph-image.png.
+      ...(images.length ? { images } : {}),
       siteName: applicationName,
       locale: 'en_US',
       url: new URL(path ?? '/', process.env.NEXT_PUBLIC_SITE_URL).toString(),
     },
     publisher,
     twitter: {
+      card: 'summary_large_image',
       site: xHandle,
       creator: xHandle,
     },

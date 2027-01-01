@@ -10,6 +10,20 @@ import homeContent from '@/content/home.json';
 import news from '@/content/news.json';
 import blogPosts from '@/content/blog.json';
 import type { Viewport } from 'next';
+import { Figtree } from 'next/font/google';
+import localFont from 'next/font/local';
+
+const figtree = Figtree({ subsets: ['latin'], variable: '--font-figtree' });
+
+/** Figtree's two arrows, which its latin subset leaves out. */
+const figtreeArrows = localFont({
+  src: '../fonts/figtree-arrows.woff2',
+  variable: '--font-figtree-arrows',
+  weight: '300 900',
+  declarations: [{ prop: 'unicode-range', value: 'U+2190, U+2192' }],
+  adjustFontFallback: false,
+  preload: false,
+});
 
 type LayoutProps = {
   readonly children: ReactNode;
@@ -28,7 +42,11 @@ const Layout: FC<LayoutProps> = async ({ children }): Promise<ReactElement> => {
   const { data } = await client.getSingle('home');
 
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${figtree.variable} ${figtreeArrows.variable}`}
+      suppressHydrationWarning
+    >
       <body className="bg-white pt-16 dark:bg-gray-900">
         <Providers>
           <PrismicPreview repositoryName={repositoryName}>

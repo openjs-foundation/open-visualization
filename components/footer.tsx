@@ -1,6 +1,8 @@
 import XIcon from './icons/x';
 import GoogleCalendarIcon from './icons/googleCalendar';
 import LinkedInIcon from './icons/linkedin';
+import Image from 'next/image';
+import Logo from './logo';
 import type { FC } from 'react';
 import type { FilledLinkToWebField } from '@prismicio/types';
 import type { HomeDocumentData, SettingsDocumentData } from '@/prismicio-types';
@@ -14,13 +16,13 @@ type FooterProps = {
 
 const social = [
   {
-    name: 'X',
-    href: 'https://x.com/openjsf',
+    name: 'Open Visualization on X',
+    href: 'https://x.com/openvisorg',
     icon: XIcon,
   },
   {
-    name: 'LinkedIn',
-    href: 'https://www.linkedin.com/company/openjs-foundation/',
+    name: 'Open Visualization on LinkedIn',
+    href: 'https://www.linkedin.com/company/openvisualization',
     icon: LinkedInIcon,
   },
   {
@@ -47,6 +49,13 @@ const Footer: FC<FooterProps> = ({
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
       <div className="grid gap-16 md:grid-cols-2 md:gap-8">
         <div className="space-y-8 md:max-w-sm">
+          <div>
+            <Logo
+              name="full-name"
+              alt="Open Visualization"
+              className="h-auto w-[230px]"
+            />
+          </div>
           <p className="text-base text-gray-500 dark:text-gray-400">
             {description}
           </p>
@@ -128,6 +137,22 @@ const Footer: FC<FooterProps> = ({
         </div>
       </div>
       <div className="mt-12 border-t border-gray-200 pt-8 dark:border-gray-700">
+        <a href="https://openjsf.org" className="mb-8 inline-block">
+          <Image
+            src="/openjs-foundation.svg"
+            width={126}
+            height={40}
+            alt="OpenJS Foundation"
+            className="dark:hidden"
+          />
+          <Image
+            src="/openjs-foundation-on-dark.svg"
+            width={126}
+            height={40}
+            alt="OpenJS Foundation"
+            className="hidden dark:block"
+          />
+        </a>
         <div className="prose max-w-none dark:prose-invert prose-p:text-sm prose-a:text-primary-blue">
           <p>
             Copyright <a href="https://openjsf.org">OpenJS Foundation</a> and
